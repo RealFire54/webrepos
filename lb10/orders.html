@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ЛанчBox — заказы</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="lunch.css">
+  <link rel="stylesheet" href="orders.css">
+  <link rel="stylesheet" href="print.css" media="print">
+</head>
+<body>
+  <header>
+    <h1>ЛанчBox</h1>
+    <nav class="nav">
+      <a class="nav__link" href="index.html">Главная</a>
+      <a class="nav__link" href="lunch.html">Собрать ланч</a>
+      <a class="nav__link" href="checkout.html">Оформить заказ</a>
+      <a class="nav__link active" href="orders.html">Заказы</a>
+      <a class="nav__link" href="#contacts">Контакты</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="orders-section">
+      <h2>История заказов</h2>
+      <p class="orders-message" id="orders-message" hidden></p>
+      <div class="orders-table-wrap" id="orders-table-wrap" hidden>
+        <table class="orders-table">
+          <thead>
+            <tr>
+              <th>№</th>
+              <th>Дата оформления</th>
+              <th>Состав заказа</th>
+              <th>Стоимость</th>
+              <th>Время доставки</th>
+              <th>Действия</th>
+            </tr>
+          </thead>
+          <tbody id="orders-body"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal__window">
+      <button class="modal__close" id="modal-close" type="button" aria-label="Закрыть">×</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <footer id="contacts">
+    <p>Адрес: Москва, ул. Тверская, д. 67</p>
+    <p>Телефон: <a href="tel:+79245401877">+7 (924) 540-18-77</a></p>
+    <p>Почта: <a href="mailto:hello@lunchbox.ru">hello@lunchbox.ru</a></p>
+    <p>Работаем ежедневно с 9:00 до 21:00</p>
+  </footer>
+  <script src="shared.js"></script>
+  <script src="orders.js"></script>
+</body>
+</html>

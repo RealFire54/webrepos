@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ЛанчBox — оформить заказ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="lunch.css">
+  <link rel="stylesheet" href="checkout.css">
+  <link rel="stylesheet" href="print.css" media="print">
+</head>
+<body>
+  <header>
+    <h1>ЛанчBox</h1>
+    <nav class="nav">
+      <a class="nav__link" href="index.html">Главная</a>
+      <a class="nav__link" href="lunch.html">Собрать ланч</a>
+      <a class="nav__link active" href="checkout.html">Оформить заказ</a>
+      <a class="nav__link" href="#contacts">Контакты</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="checkout-section">
+      <h2>Состав заказа</h2>
+      <p class="checkout-empty" id="checkout-empty">Ничего не выбрано. Чтобы добавить блюда в заказ, перейдите на страницу <a href="lunch.html">Собрать ланч</a>.</p>
+      <div class="dishes" id="checkout-items"></div>
+    </section>
+
+    <section class="checkout-section">
+      <h2>Оформление заказа</h2>
+      <form class="order__form" id="checkout-form" action="https://httpbin.org/post" method="POST" novalidate>
+        <div class="order__col">
+          <h3>Ваш заказ</h3>
+          <div id="order-summary" class="order__list"></div>
+          <label class="order__label" for="comment">Комментарий к заказу</label>
+          <textarea id="comment" name="comment" rows="4"></textarea>
+        </div>
+
+        <div class="order__col">
+          <h3>Ваши данные</h3>
+
+          <label class="order__label" for="full_name">Имя</label>
+          <input type="text" id="full_name" name="full_name" placeholder="Иван">
+
+          <label class="order__label" for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="mail@example.com">
+
+          <label class="order__choice"><input type="checkbox" id="subscribe" name="subscribe" checked> Получать информацию о скидках и акциях</label>
+
+          <label class="order__label" for="phone">Номер телефона</label>
+          <input type="tel" id="phone" name="phone" placeholder="+7 999 123-45-67">
+
+          <label class="order__label" for="delivery_address">Адрес доставки</label>
+          <input type="text" id="delivery_address" name="delivery_address" placeholder="Москва, ул. Тверская, д. 67">
+          <p class="order__note">Доставка осуществляется только по Москве</p>
+
+          <p class="order__group-title">Время доставки:</p>
+          <label class="order__choice"><input type="radio" name="delivery_type" value="now" checked> Как можно скорее</label>
+          <label class="order__choice"><input type="radio" name="delivery_type" value="by_time"> К указанному времени</label>
+
+          <label class="order__label" for="delivery_time">Укажите время доставки</label>
+          <input type="time" id="delivery_time" name="delivery_time" min="07:00" max="23:00" step="300">
+          <p class="order__note">Доступное время доставки с 7:00 до 23:00</p>
+
+          <div class="order__buttons">
+            <button type="reset">Сбросить</button>
+            <button type="submit">Отправить</button>
+          </div>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer id="contacts">
+    <p>Адрес: Москва, ул. Тверская, д. 67</p>
+    <p>Телефон: <a href="tel:+79245401877">+7 (924) 540-18-77</a></p>
+    <p>Почта: <a href="mailto:hello@lunchbox.ru">hello@lunchbox.ru</a></p>
+    <p>Работаем ежедневно с 9:00 до 21:00</p>
+  </footer>
+  <script src="shared.js"></script>
+  <script src="checkout.js"></script>
+</body>
+</html>

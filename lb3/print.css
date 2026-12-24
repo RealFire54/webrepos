@@ -1,0 +1,45 @@
+@media print {
+  header,
+  nav,
+  footer,
+  button,
+  form,
+  .filters {
+    display: none !important;
+  }
+
+  body {
+    display: block;
+    margin: 0;
+    color: #000000;
+    background-color: #ffffff;
+    font-size: 14px;
+  }
+
+  a {
+    color: #000000;
+    text-decoration: none;
+  }
+
+  .menu-section {
+    margin-bottom: 16px;
+  }
+
+  .dishes {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .dish {
+    padding: 10px;
+    border: 1px solid #000000;
+    border-radius: 0;
+    filter: none;
+    break-inside: avoid;
+  }
+
+  .dish__img {
+    border-radius: 0;
+  }
+}

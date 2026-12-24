@@ -1,0 +1,23 @@
+.checkout-section {
+  margin-bottom: 30px;
+}
+
+.checkout-section h2 {
+  margin-top: 0;
+}
+
+.checkout-empty {
+  margin: 0 0 16px;
+  padding: 16px;
+  background-color: #f7f3ee;
+  border-radius: 12px;
+}
+
+.checkout-empty[hidden] {
+  display: none;
+}
+
+.checkout-empty a {
+  color: #c94f03;
+  text-decoration: underline;
+}

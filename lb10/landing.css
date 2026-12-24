@@ -1,0 +1,48 @@
+body {
+  font-family: 'Roboto', sans-serif;
+  color: #333333;
+}
+
+.navbar-brand {
+  color: #c94f03;
+}
+
+.navbar-brand:hover {
+  color: #9f3f02;
+}
+
+.btn-brand {
+  color: #ffffff;
+  background-color: #c94f03;
+  border-color: #c94f03;
+}
+
+.btn-brand:hover,
+.btn-brand:focus {
+  color: #ffffff;
+  background-color: #9f3f02;
+  border-color: #9f3f02;
+}
+
+.hero {
+  background-color: #faf6f1;
+}
+
+.hero__img {
+  width: 100%;
+  max-height: 380px;
+  object-fit: cover;
+}
+
+.cta {
+  color: #ffffff;
+  background-color: #2b1d16;
+}
+
+.cta .lead {
+  color: #f1e7df;
+}
+
+#contacts a {
+  color: #c94f03;
+}

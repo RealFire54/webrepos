@@ -1,0 +1,236 @@
+.menu-section {
+  margin-bottom: 30px;
+}
+
+.menu-section h2 {
+  margin-top: 0;
+}
+
+/* Сетка карточек */
+.dishes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.dish {
+  display: flex;
+  flex-direction: column;
+  padding: 30px 40px;
+  background-color: #ffffff;
+  border: 2px solid transparent;
+  border-radius: 35px;
+  cursor: pointer;
+  filter: drop-shadow(17px 19px 24px rgba(0, 0, 0, 0.13));
+}
+
+.dish:hover,
+.dish_selected {
+  border-color: #c94f03;
+}
+
+.dish:hover .dish__button,
+.dish_selected .dish__button {
+  background-color: #c94f03;
+  color: #ffffff;
+}
+
+.dish__img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 600 / 375;
+  object-fit: cover;
+  border-radius: 35px;
+}
+
+.dish__price {
+  margin: 20px 0 0;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.dish__name {
+  flex: 1;
+  margin: 0;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.dish__count {
+  margin: 0 0 15px;
+  color: #888888;
+}
+
+.dish__button {
+  margin-top: auto;
+  padding: 10px 30px;
+  font-family: inherit;
+  font-size: 16px;
+  background-color: #f1eee9;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* Форма заказа */
+.order__form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.order__col h3 {
+  margin: 0 0 8px;
+}
+
+.order__form input[type="text"],
+.order__form input[type="email"],
+.order__form input[type="tel"],
+.order__form input[type="time"],
+.order__form select,
+.order__form textarea {
+  width: 100%;
+  padding: 10px 12px;
+  font-family: inherit;
+  font-size: 16px;
+  color: #333333;
+  background-color: #ffffff;
+  border: 1px solid #bbbbbb;
+  border-radius: 8px;
+}
+
+.order__form input[type="checkbox"],
+.order__form input[type="radio"] {
+  margin-right: 6px;
+}
+
+.order__label {
+  display: block;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+.order__choice {
+  display: block;
+  margin: 8px 0;
+}
+
+.order__group-title {
+  margin: 12px 0 4px;
+  font-weight: 500;
+}
+
+.order__note {
+  margin: 6px 0;
+  font-size: 14px;
+  font-style: italic;
+  color: #555555;
+}
+
+.order__empty {
+  color: #777777;
+}
+
+.order__row {
+  margin: 10px 0;
+}
+
+.order__row-title {
+  margin: 0;
+  font-weight: 700;
+}
+
+.order__row-value {
+  margin: 2px 0 0;
+}
+
+.order__total {
+  margin-top: 14px;
+  font-weight: 700;
+}
+
+.order__total p {
+  margin: 2px 0;
+  font-weight: 700;
+}
+
+.order__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.order__buttons button {
+  padding: 10px 22px;
+  font-family: inherit;
+  font-size: 16px;
+  color: #333333;
+  background-color: #ffffff;
+  border: 1px solid #c94f03;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.order__buttons button[type="submit"] {
+  color: #ffffff;
+  background-color: #c94f03;
+}
+
+.order__buttons button:hover {
+  color: #ffffff;
+  background-color: #c94f03;
+}
+
+/* Адаптивность страницы «Собрать ланч» */
+@media (max-width: 800px) {
+  .dishes {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .order__form {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  .dishes {
+    grid-template-columns: 1fr;
+  }
+
+  .dish {
+    padding: 20px 25px;
+  }
+
+  .menu-section h2 {
+    text-align: center;
+  }
+}
+
+/* Фильтры блюд */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 0 0 14px;
+}
+
+.filter {
+  padding: 0;
+  font-family: inherit;
+  font-size: 15px;
+  color: #c94f03;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.filter:hover {
+  text-decoration: underline;
+}
+
+.filter_active {
+  font-weight: 700;
+  text-decoration: underline;
+}

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ЛанчBox — бизнес-ланчи с доставкой по Москве</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="landing.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="landing.html">ЛанчBox</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Переключить навигацию">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#about">О нас</a></li>
+          <li class="nav-item"><a class="nav-link" href="#advantages">Преимущества</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Обратная связь</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacts">Контакты</a></li>
+          <li class="nav-item ms-lg-3"><a class="btn btn-brand" href="lunch.html">Собрать ланч</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero py-5" id="about">
+    <div class="container">
+      <div class="row align-items-center g-4 g-lg-5">
+        <div class="col-12 col-lg-6">
+          <h1 class="display-5 fw-bold mb-3">Бизнес-ланчи с доставкой в офис за 60 минут</h1>
+          <p class="lead mb-4">ЛанчBox готовит свежие супы, горячие блюда, салаты и десерты в Москве. Соберите свой ланч или выберите готовое комбо — мы привезём заказ к назначенному времени.</p>
+          <a class="btn btn-brand btn-lg" href="lunch.html">Собрать ланч</a>
+        </div>
+        <div class="col-12 col-lg-6">
+          <img class="img-fluid rounded-4 shadow-sm hero__img" src="lunch.jpg" alt="Бизнес-ланч ЛанчBox">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="py-5 bg-light" id="advantages">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-4">Почему выбирают ЛанчBox</h2>
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-body">
+              <h3 class="h5 card-title">Доставка за 60 минут</h3>
+              <p class="card-text mb-0">Курьер привезёт горячий обед в офис в течение часа после оформления заказа.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-body">
+              <h3 class="h5 card-title">Свежие продукты</h3>
+              <p class="card-text mb-0">Каждое утро мы закупаем продукты и готовим блюда небольшими партиями.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-md-4">
+          <div class="card h-100 border-0 shadow-sm">
+            <div class="card-body">
+              <h3 class="h5 card-title">Готовые комбо</h3>
+              <p class="card-text mb-0">Собирайте заказ из любимых блюд или выбирайте выгодный готовый набор на сайте.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta py-5">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-3">Соберите ланч за пару минут</h2>
+      <p class="lead mb-4">Выберите суп, главное блюдо, салат, напиток и десерт — стоимость посчитается автоматически.</p>
+      <a class="btn btn-brand btn-lg" href="lunch.html">Перейти к меню</a>
+    </div>
+  </section>
+
+  <section class="py-5" id="contact">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-lg-6">
+          <h2 class="fw-bold mb-3">Обратная связь</h2>
+          <form class="row g-3" action="https://httpbin.org/post" method="POST">
+            <div class="col-12">
+              <label class="form-label" for="name">Имя</label>
+              <input class="form-control" type="text" id="name" name="name" placeholder="Иван" required>
+            </div>
+            <div class="col-12">
+              <label class="form-label" for="email">Email</label>
+              <input class="form-control" type="email" id="email" name="email" placeholder="mail@example.com" required>
+            </div>
+            <div class="col-12">
+              <label class="form-label" for="message">Сообщение</label>
+              <textarea class="form-control" id="message" name="message" rows="4" placeholder="Ваш вопрос или пожелание" required></textarea>
+            </div>
+            <div class="col-12">
+              <button class="btn btn-brand" type="submit">Отправить</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="col-12 col-lg-6" id="contacts">
+          <h2 class="fw-bold mb-3">Контакты</h2>
+          <p class="mb-2"><strong>Адрес:</strong> Москва, ул. Тверская, д. 67</p>
+          <p class="mb-2"><strong>Телефон:</strong> <a href="tel:+79245401877">+7 (924) 540-18-77</a></p>
+          <p class="mb-2"><strong>Почта:</strong> <a href="mailto:hello@lunchbox.ru">hello@lunchbox.ru</a></p>
+          <p class="mb-0"><strong>Часы работы:</strong> ежедневно с 9:00 до 21:00</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-4 bg-dark text-white">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+      <span>© 2026 ЛанчBox. Бизнес-ланчи с доставкой.</span>
+      <a class="link-light" href="index.html">Главная страница</a>
+    </div>
+  </footer>
+
+  <script src="vendor/bootstrap.bundle.min.js"></script>
+</body>
+</html>
